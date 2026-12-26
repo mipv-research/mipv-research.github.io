@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mipv-research.github.io/sitemap.xml
